@@ -1,0 +1,12 @@
+# Kaggle outputs / local data (never commit competition data or submissions)
+submission.csv
+*.pth
+data/
+features/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+
+*.egg-info/
